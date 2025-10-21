@@ -1,0 +1,60 @@
+.mainpic{
+    position: relative;
+    width: 50%;
+}
+.image{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.Overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 400px;
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+ background-image: url(/new21pic2.jpg);
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+}
+.mainpic:hover .Overlay {
+  opacity: 1;
+}
+.Text {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+:root{
+    --primary : rgb(82, 144, 202);
+    --text-size:30px;
+    --backcolor:rgb(190, 231, 243);
+
+}
+.lorem{
+    color: var(--primary);
+    font-size: var(--text-size);
+    background-color: var(--backcolor);
+}
+.footer{
+    width: 100%;
+    height: 130px;
+    background-color: rgb(209, 185, 231);
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding-top: 60px;
+    color: rgb(57, 13, 139);
+    font-weight: 900;
+}
